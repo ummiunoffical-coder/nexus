@@ -536,6 +536,9 @@ html[dir="rtl"] .updates-form input{text-align:right}
 @media (min-width:900px){.tool-card-wide{grid-column:1/-1}}
 .tool-output{font-size:1rem;line-height:1.7;background:rgba(3,10,20,.45);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;margin-top:1rem}
 .tool-output[hidden]{display:none}
+.tool-output p{margin:.45rem 0}
+.tool-output ul{margin:.45rem 0;padding-left:1.25rem}
+html[dir="rtl"] .tool-output ul{padding-left:0;padding-right:1.25rem}
 /* Keyword extractor chips */
 .kw-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1rem}
 .kw-chips[hidden]{display:none}

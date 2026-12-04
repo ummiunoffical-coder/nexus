@@ -36,7 +36,7 @@
 }
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050814'/%3E%3Cpath d='M9 23V9l14 14V9' stroke='%232ee6ff' stroke-width='3.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261115-23">
+<link rel="stylesheet" href="style.css?v=20261204-24">
 </head>
 <body>
 
@@ -351,7 +351,7 @@
   <div class="container">
     <p class="section-kicker reveal" data-i18n="tools.kicker">05 · TOOLKIT</p>
     <h2 class="section-title reveal" id="toolsTitle" data-i18n="tools.title">Tools that <span class="grad-text">work</span></h2>
-    <p class="section-sub reveal" data-i18n="tools.sub">Six instruments from the grid, free for every traveller — pick one and it opens on a page of its own: a typing test, a study timer, a text summarizer, a sentiment analyzer, a prompt generator for image AIs and a keyword extractor.</p>
+    <p class="section-sub reveal" data-i18n="tools.sub">Seven instruments from the grid, free for every traveller — pick one and it opens on a page of its own: a typing test, a study timer, a text summarizer, a sentiment analyzer, a prompt generator for image AIs, a keyword extractor and an AI website check.</p>
 
     <nav class="tools-index reveal" aria-label="Toolkit index">
       <a class="tool-row" href="#tool-typing">
@@ -399,6 +399,14 @@
         <span class="tool-row-main">
           <span class="tool-row-name" data-i18n="kw.title">Keyword Extractor</span>
           <span class="tool-row-desc" data-i18n="kw.sub">Paste any text — English or اردو — and the grid counts its content words and hands back the heaviest ones as keywords, right here in your browser.</span>
+        </span>
+        <span class="tool-open" data-i18n="tools.open">OPEN</span>
+      </a>
+      <a class="tool-row" href="#tool-sitecheck">
+        <span class="tool-num" aria-hidden="true">07</span>
+        <span class="tool-row-main">
+          <span class="tool-row-name" data-i18n="sitecheck.title">AI Website Check</span>
+          <span class="tool-row-desc" data-i18n="sitecheck.sub">Enter any business website address and the grid fetches the page and reads it with live AI: what is there, what is missing — chatbot, WhatsApp and contact options, SEO basics, mobile readiness. This one needs the internet; the page is fetched by the NEXUS server, never stored.</span>
         </span>
         <span class="tool-open" data-i18n="tools.open">OPEN</span>
       </a>
@@ -560,6 +568,25 @@
   </div>
 </section>
 
+<!-- ================= TOOL VIEW: AI WEBSITE CHECK ================= -->
+<section class="tool-view" id="view-sitecheck" hidden aria-labelledby="viewTitle-sitecheck">
+  <div class="container">
+    <a class="tool-back" href="#tools" data-i18n="tools.back">← All tools</a>
+    <h2 class="tool-view-title" id="viewTitle-sitecheck" data-i18n="sitecheck.title">AI Website Check</h2>
+    <div class="tool-card reveal">
+        <p class="tool-sub" data-i18n="sitecheck.sub">Enter any business website address and the grid fetches the page and reads it with live AI: what is there, what is missing — chatbot, WhatsApp and contact options, SEO basics, mobile readiness. This one needs the internet; the page is fetched by the NEXUS server, never stored.</p>
+        <label class="visually-hidden" for="scInput">Website address to check</label>
+        <input type="url" id="scInput" class="tool-area" data-i18n-ph="sitecheck.inputPh" placeholder="e.g. https://yourbusiness.com" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <p class="tool-actions">
+          <button class="btn btn-primary" type="button" id="scBtn" data-i18n="sitecheck.btn">CHECK WEBSITE</button>
+          <button class="btn btn-ghost" type="button" id="scCopy" data-i18n="sitecheck.copy">COPY</button>
+        </p>
+        <div class="tool-output" id="scOutput" hidden></div>
+        <p class="tool-result" id="scStat" role="status" aria-live="polite" data-i18n="sitecheck.idle">Your report will appear here.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ================= NEXA VIEW: LIVE AI ================= -->
 <section class="tool-view" id="view-nexa" hidden aria-labelledby="viewTitle-nexa">
   <div class="container">
@@ -650,6 +677,6 @@
   </button>
 </div>
 
-<script src="script.js?v=20261115-23"></script>
+<script src="script.js?v=20261204-24"></script>
 </body>
 </html>

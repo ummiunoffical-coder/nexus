@@ -106,7 +106,7 @@
       "updates.note": "One email when something new lands on the grid. Powered by Buttondown.",
       "tools.kicker": "05 · TOOLKIT",
       "tools.title": "Tools that <span class=\"grad-text\">work</span>",
-      "tools.sub": "Six instruments from the grid, free for every traveller — pick one to open it on its own page: a typing test, a study timer, a text summariser, a sentiment analyser, a prompt generator for image AIs and a keyword extractor.",
+      "tools.sub": "Seven instruments from the grid, free for every traveller — pick one to open it on its own page: a typing test, a study timer, a text summariser, a sentiment analyser, a prompt generator for image AIs, a keyword extractor and an AI website check.",
       "tools.open": "OPEN",
       "tools.back": "← All tools",
       "typing.title": "Typing Test",
@@ -192,6 +192,19 @@
       "kw.idle": "Your keywords will appear here.",
       "kw.empty": "Paste some text first — the grid needs words to weigh.",
       "kw.stat": "{shown} keywords shown, from {total} distinct content words.",
+      "sitecheck.title": "AI Website Check",
+      "sitecheck.sub": "Enter any business website address and the grid fetches the page and reads it with live AI: what is there, what is missing — chatbot, WhatsApp and contact options, SEO basics, mobile readiness. This one needs the internet; the page is fetched by the NEXUS server, never stored.",
+      "sitecheck.inputPh": "e.g. https://yourbusiness.com",
+      "sitecheck.btn": "CHECK WEBSITE",
+      "sitecheck.checking": "Fetching the page and reading it with AI — a few seconds…",
+      "sitecheck.copy": "COPY",
+      "sitecheck.copied": "✓ Report copied — paste it anywhere.",
+      "sitecheck.idle": "Your report will appear here.",
+      "sitecheck.done": "Report ready.",
+      "sitecheck.empty": "Enter a website address first — the grid needs a page to read.",
+      "sitecheck.invalid": "That address does not look right. Check it and try again — it should start with http:// or https://.",
+      "sitecheck.notHtml": "That address did not return a web page the grid can read. Try the site's main address.",
+      "sitecheck.offline": "The check needs an internet connection — the AI could not be reached. Check the connection and try again.",
       "footer.about": "NEXUS is a concept experience crafted with plain HTML, CSS and JavaScript. Built as a tribute to the neon futures we were promised — and the real one we are building.",
       "footer.navigate": "Navigate",
       "footer.navHome": "Home",
@@ -295,7 +308,7 @@
       "updates.note": "جب بھی گرڈ پر کچھ نیا آئے گا، ایک ای میل ملے گی۔ Buttondown کے ذریعے۔",
       "tools.kicker": "05 · ٹول کٹ",
       "tools.title": "اوزار جو <span class=\"grad-text\">کام</span> کرتے ہیں",
-      "tools.sub": "گرڈ کے چھ اوزار، ہر مسافر کے لیے مفت — کوئی ایک چنیں اور وہ اپنے الگ صفحے پر کھل جائے گا: ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، متن کا خلاصہ بنانے والا، جذبات کا تجزیہ کرنے والا، تصویری اے آئی کے لیے پرامپٹ بنانے والا اور اہم الفاظ نکالنے والا۔",
+      "tools.sub": "گرڈ کے سات اوزار، ہر مسافر کے لیے مفت — کوئی ایک چنیں اور وہ اپنے الگ صفحے پر کھل جائے گا: ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، متن کا خلاصہ بنانے والا، جذبات کا تجزیہ کرنے والا، تصویری اے آئی کے لیے پرامپٹ بنانے والا، اہم الفاظ نکالنے والا اور اے آئی ویب سائٹ جانچ۔",
       "tools.open": "کھولیں",
       "tools.back": "→ تمام اوزار",
       "typing.title": "ٹائپنگ ٹیسٹ",
@@ -381,6 +394,19 @@
       "kw.idle": "آپ کے اہم الفاظ یہاں ظاہر ہوں گے۔",
       "kw.empty": "پہلے کچھ متن لگائیں — تولنے کے لیے گرڈ کو الفاظ چاہئیں۔",
       "kw.stat": "{total} الگ بامعنی الفاظ میں سے {shown} اہم الفاظ دکھائے گئے۔",
+      "sitecheck.title": "اے آئی ویب سائٹ جانچ",
+      "sitecheck.sub": "کسی بھی کاروباری ویب سائٹ کا پتہ لکھیں، گرڈ وہ صفحہ لا کر لائیو اے آئی سے پڑھے گا: کیا موجود ہے، کیا غائب ہے — چیٹ بوٹ، واٹس ایپ اور رابطے کے ذرائع، SEO کی بنیادیں، موبائل کے لیے تیاری۔ اس اوزار کے لیے انٹرنیٹ چاہیے؛ صفحہ نیکسس سرور لا کر پڑھتا ہے، محفوظ نہیں کرتا۔",
+      "sitecheck.inputPh": "مثلاً https://yourbusiness.com",
+      "sitecheck.btn": "ویب سائٹ جانچیں",
+      "sitecheck.checking": "صفحہ لایا جا رہا ہے اور اے آئی سے پڑھا جا رہا ہے — چند لمحے…",
+      "sitecheck.copy": "کاپی کریں",
+      "sitecheck.copied": "✓ رپورٹ کاپی ہو گئی — جہاں چاہیں لگا دیں۔",
+      "sitecheck.idle": "آپ کی رپورٹ یہاں ظاہر ہوگی۔",
+      "sitecheck.done": "رپورٹ تیار ہے۔",
+      "sitecheck.empty": "پہلے ویب سائٹ کا پتہ لکھیں — پڑھنے کے لیے گرڈ کو صفحہ چاہیے۔",
+      "sitecheck.invalid": "یہ پتہ درست نہیں لگتا۔ جانچ کر دوبارہ کوشش کریں — پتہ http:// یا https:// سے شروع ہونا چاہیے۔",
+      "sitecheck.notHtml": "اس پتے سے ایسا ویب صفحہ نہیں ملا جسے گرڈ پڑھ سکے۔ سائٹ کا مرکزی پتہ آزمائیں۔",
+      "sitecheck.offline": "اس جانچ کے لیے انٹرنیٹ چاہیے — اے آئی تک رسائی نہیں ہو سکی۔ کنکشن جانچ کر دوبارہ کوشش کریں۔",
       "footer.about": "نیکسس سادہ HTML، CSS اور JavaScript سے تیار کردہ ایک تصوراتی تجربہ ہے۔ یہ ان نیون مستقبلوں کی یاد میں بنایا گیا جن کا وعدہ کیا گیا تھا — اور اس اصل مستقبل کے لیے جو ہم خود بنا رہے ہیں۔",
       "footer.navigate": "رہنمائی",
       "footer.navHome": "ہوم",
@@ -2050,7 +2076,8 @@
      14) TOOL VIEWS — the Toolkit section is an index of tool
      names; each name is a hash route (#tool-typing,
      #tool-timer, #tool-summarizer, #tool-sentiment,
-     #tool-prompt, #tool-keywords) that opens its tool as a page-like view:
+     #tool-prompt, #tool-keywords, #tool-sitecheck) that opens
+     its tool as a page-like view:
      <main> gains .view-open (CSS hides every other section)
      and exactly one .tool-view is shown. Any other hash —
      #tools included — restores the full page. The tool
@@ -2068,7 +2095,8 @@
     "tool-summarizer": "view-summarizer",
     "tool-sentiment": "view-sentiment",
     "tool-prompt": "view-prompt",
-    "tool-keywords": "view-keywords"
+    "tool-keywords": "view-keywords",
+    "tool-sitecheck": "view-sitecheck"
   };
   var PAGE_VIEWS = {
     "nexa": "view-nexa"
@@ -2755,5 +2783,171 @@
       });
     });
     if (I18N_API && I18N_API.onChange) I18N_API.onChange(function () { kwSay(); });
+  }
+
+  /* AI website check — the one tool that leaves the browser:
+     the address goes to the NEXA Worker, which fetches the
+     page server-side and has the live AI read its signals
+     (see worker/nexa-worker.js, POST /sitecheck). ANY failure
+     — offline, timeout, a Worker error — lands on one plain
+     message; nothing is stored and the rest of the site never
+     notices. The report is rendered with the same small
+     formatter shape as NEXA's AI replies (paragraphs, bullet
+     lists, **bold**, `code`); NEXA's own copy lives inside her
+     panel's scope, so a twin is kept here. */
+  var scInput = document.getElementById("scInput");
+  if (scInput) {
+    var scBtn = document.getElementById("scBtn"),
+        scOutput = document.getElementById("scOutput"),
+        scStat = document.getElementById("scStat"),
+        scCopy = document.getElementById("scCopy");
+    var scReport = null;
+    var scBusy = false;
+    var scMsgKey = "sitecheck.idle";
+    function scSay() {
+      if (scStat) scStat.textContent = L(scMsgKey);
+    }
+    function scEscapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+    function scFormat(text) {
+      function inline(s) {
+        return s
+          .replace(/`([^`]+)`/g, "<code>$1</code>")
+          .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      }
+      var lines = scEscapeHtml(text).split(/\r\n|\r|\n/);
+      var out = [], para = [], list = null, i, line, m;
+      function flushPara() {
+        if (para.length) { out.push("<p>" + para.join("<br>") + "</p>"); para = []; }
+      }
+      function flushList() {
+        if (list) {
+          var items = "";
+          for (var j = 0; j < list.length; j++) items += "<li>" + list[j] + "</li>";
+          out.push("<ul>" + items + "</ul>");
+          list = null;
+        }
+      }
+      for (i = 0; i < lines.length; i++) {
+        line = lines[i];
+        if (/^\s*$/.test(line)) { flushPara(); flushList(); continue; }
+        m = line.match(/^\s*[-•*]\s+(.+)$/);
+        if (m) { flushPara(); if (!list) list = []; list.push(inline(m[1])); continue; }
+        flushList();
+        para.push(inline(line.replace(/^\s+|\s+$/g, "")));
+      }
+      flushPara(); flushList();
+      return out.join("");
+    }
+    function scShowReport(text) {
+      scReport = text;
+      if (!scOutput) return;
+      scOutput.innerHTML = scFormat(text);
+      scOutput.hidden = false;
+    }
+    function scFail(key) {
+      scReport = null;
+      if (scOutput) { scOutput.hidden = true; scOutput.innerHTML = ""; }
+      scMsgKey = key;
+      scSay();
+    }
+    function scDone() {
+      scBusy = false;
+      if (scBtn) scBtn.disabled = false;
+    }
+    function scRun() {
+      if (scBusy) return;
+      var raw = String(scInput.value || "").trim();
+      if (!raw) { scFail("sitecheck.empty"); return; }
+      var candidate = /^[a-z][a-z0-9+.-]*:/i.test(raw) ? raw : "https://" + raw;
+      var parsed = null;
+      try { parsed = new URL(candidate); } catch (err) { parsed = null; }
+      if (!parsed || (parsed.protocol !== "http:" && parsed.protocol !== "https:")) {
+        scFail("sitecheck.invalid");
+        return;
+      }
+      if (typeof fetch !== "function" ||
+          (typeof navigator !== "undefined" && navigator.onLine === false)) {
+        scFail("sitecheck.offline");
+        return;
+      }
+      scBusy = true;
+      if (scBtn) scBtn.disabled = true;
+      if (scOutput) { scOutput.hidden = true; scOutput.innerHTML = ""; }
+      scReport = null;
+      scMsgKey = "sitecheck.checking";
+      scSay();
+      var controller = null, timer = null;
+      if (typeof AbortController !== "undefined") {
+        try { controller = new AbortController(); } catch (err) { controller = null; }
+      }
+      if (controller) {
+        timer = setTimeout(function () {
+          try { controller.abort(); } catch (err) {}
+        }, 20000);
+      }
+      var opts = {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          url: parsed.toString(),
+          lang: I18N_API && typeof I18N_API.lang === "function" ? I18N_API.lang() : "en"
+        })
+      };
+      if (controller) opts.signal = controller.signal;
+      fetch(NEXA_AI_ENDPOINT.replace(/\/+$/, "") + "/sitecheck", opts).then(function (res) {
+        if (timer) clearTimeout(timer);
+        if (typeof res.json === "function") return res.json();
+        return null;
+      }).then(function (data) {
+        scDone();
+        if (!data) { scFail("sitecheck.offline"); return; }
+        if (typeof data.report === "string" && data.report.trim()) {
+          scShowReport(data.report.trim());
+          scMsgKey = "sitecheck.done";
+          scSay();
+          return;
+        }
+        if (data.error === "invalid_url") { scFail("sitecheck.invalid"); return; }
+        if (data.error === "not_html") { scFail("sitecheck.notHtml"); return; }
+        scFail("sitecheck.offline");
+      }).catch(function () {
+        if (timer) clearTimeout(timer);
+        scDone();
+        scFail("sitecheck.offline");
+      });
+    }
+    function scCopied() { scMsgKey = "sitecheck.copied"; scSay(); }
+    function scFallbackCopy(text) {
+      try {
+        var tmp = document.createElement("textarea");
+        tmp.value = text;
+        tmp.style.position = "fixed";
+        tmp.style.opacity = "0";
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand("copy");
+        document.body.removeChild(tmp);
+      } catch (e) { /* best effort — the report stays on screen to copy by hand */ }
+      scCopied();
+    }
+    if (scBtn) scBtn.addEventListener("click", scRun);
+    scInput.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); scRun(); }
+    });
+    if (scCopy) scCopy.addEventListener("click", function () {
+      if (!scReport) { scMsgKey = "sitecheck.empty"; scSay(); return; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(scReport).then(scCopied, function () { scFallbackCopy(scReport); });
+      } else {
+        scFallbackCopy(scReport);
+      }
+    });
+    if (I18N_API && I18N_API.onChange) I18N_API.onChange(function () { scSay(); });
   }
 })();
