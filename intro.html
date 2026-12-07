@@ -15,7 +15,7 @@
   #hdr .name{font-weight:800;letter-spacing:2px;font-size:19px}
   #hdr .nav{font-size:13px;letter-spacing:1px;color:#cfd8e4}
   #hdr .nav b{color:#fff;border-bottom:2px solid #fff;padding-bottom:3px;font-weight:600}
-  #sub{left:16%;bottom:19%;font-size:clamp(15px,2.4vw,26px)}
+  #sub{left:9%;bottom:8%;font-size:clamp(15px,2.4vw,26px)}
   #sub b{font-weight:800}
   #sub i{color:#c3cedd}
   #pill{right:30px;bottom:26px;border:1px solid #aeb9c8;border-radius:100px;padding:8px 20px;font-size:14px;color:#dbe3ee}
@@ -118,8 +118,8 @@ function buildPortrait(img){
 new THREE.FontLoader().load('https://unpkg.com/three@0.128.0/examples/fonts/helvetiker_bold.typeface.json', font => {
   const name = layoutLetters(font, 'UMAIR', 15, 3.4, 2.2);
   name.position.y = 2; scene.add(name);
-  const folio = layoutLetters(font, 'PORTFOLIO', 16.5, 3.6, 1.6);
-  folio.position.y = -21; folio.visible = false; scene.add(folio);
+  const folio = layoutLetters(font, 'PORTFOLIO', 13.2, 3.2, 1.3);
+  folio.position.y = -20; folio.visible = false; scene.add(folio);
   const stars = makeStars();
 
   const img = new Image();
@@ -140,14 +140,14 @@ new THREE.FontLoader().load('https://unpkg.com/three@0.128.0/examples/fonts/helv
     tl.to('#dot', { opacity:0, duration:0.3 }, 0.8);
     /* name collapses, PORTFOLIO arrives */
     name.userData.meshes.forEach((m,i)=>{
-      tl.to(m.position, { x:0, y:-21, z:0, duration:0.55, ease:'power2.in' }, 2.7 + i*0.045);
+      tl.to(m.position, { x:0, y:-20, z:0, duration:0.55, ease:'power2.in' }, 2.7 + i*0.045);
       tl.to(m.scale, { x:0.05, y:0.05, z:0.05, duration:0.55, ease:'power2.in' }, 2.7 + i*0.045);
       tl.to(m.rotation, { y:Math.PI*1.5, duration:0.55, ease:'power2.in' }, 2.7 + i*0.045);
     });
     tl.set(name, { visible:false }, 3.35);
     tl.set(folio, { visible:true }, 3.1);
     folio.userData.meshes.forEach((m,i)=>{
-      m.position.set(m.userData.homeX, -21, 0); m.scale.setScalar(0.35);
+      m.position.set(m.userData.homeX, -20, 0); m.scale.setScalar(0.35);
       m.rotation.x = -1.3; m.material.opacity = 0;
       tl.to(m.scale, { x:1, y:1, z:1, duration:0.7 }, 3.1 + i*0.05);
       tl.to(m.rotation, { x:0, duration:0.7 }, 3.1 + i*0.05);
