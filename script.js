@@ -52,14 +52,14 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
       "nav.technology": "Technology",
       "nav.tools": "Tools",
       "nav.about": "About",
+      "nav.cta": "Get Website",
       "nav.openMenu": "Open menu",
       "nav.closeMenu": "Close menu",
       "hero.status": "SYSTEM ONLINE",
       "hero.sub": "Step into a new dimension of digital experience.",
       "hero.enter": "ENTER THE FUTURE",
-      "hero.explore": "EXPLORE NEXUS",
-      "hero.share": "SHARE",
-      "hero.note": "An experimental digital experience — no downloads, no sign-up.",
+      "hero.note": "A fast, modern website for your business.",
+      "hero.talk": "Talk to NEXA",
       "discover.kicker": "01 · DISCOVER",
       "discover.title": "Choose your <span class=\"grad-text\">dimension</span>",
       "discover.sub": "Three gateways into the NEXUS grid. Select a card to open its briefing.",
@@ -253,8 +253,6 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
       "nexaPromo.title": "Meet NEXA — a real AI",
       "nexaPromo.sub": "Ask anything. NEXA now answers with live AI, in English, Roman Urdu and اردو.",
       "nexaPromo.btn": "ASK NEXA",
-      "biz.line": "Get a website like this one for your business",
-      "biz.btn": "Get your website - Email us",
       "work.kicker": "05 · OUR WORK",
       "work.title": "Our work — <span class=\"grad-text\">this very site</span>",
       "work.sub": "NEXUS is not a mockup. It is a live website we designed and built — and it is the working sample of what your business gets.",
@@ -289,14 +287,14 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
       "nav.technology": "ٹیکنالوجی",
       "nav.tools": "اوزار",
       "nav.about": "بارے میں",
+      "nav.cta": "ویب سائٹ بنوائیں",
       "nav.openMenu": "مینیو کھولیں",
       "nav.closeMenu": "مینیو بند کریں",
       "hero.status": "سسٹم آن لائن",
       "hero.sub": "ڈیجیٹل تجربے کی ایک نئی جہت میں قدم رکھیں۔",
       "hero.enter": "مستقبل میں داخل ہوں",
-      "hero.explore": "نیکسس دریافت کریں",
-      "hero.share": "شیئر کریں",
-      "hero.note": "ایک تجرباتی ڈیجیٹل تجربہ — نہ ڈاؤن لوڈ، نہ سائن اپ۔",
+      "hero.note": "آپ کے بزنس کے لیے تیز اور جدید ویب سائٹ۔",
+      "hero.talk": "NEXA سے بات کریں",
       "discover.kicker": "01 · دریافت",
       "discover.title": "اپنی <span class=\"grad-text\">جہت</span> منتخب کریں",
       "discover.sub": "نیکسس گرڈ کے تین دروازے۔ بریفنگ کھولنے کے لیے کوئی کارڈ منتخب کریں۔",
@@ -490,8 +488,6 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
       "nexaPromo.title": "نیکسا سے ملیں — ایک اصلی AI",
       "nexaPromo.sub": "کچھ بھی پوچھیں۔ نیکسا اب لائیو AI سے جواب دیتی ہے — انگریزی، رومن اردو اور اردو میں۔",
       "nexaPromo.btn": "نیکسا سے پوچھیں",
-      "biz.line": "اس سائٹ جیسی ویب سائٹ اپنے بزنس کے لیے بنوائیں",
-      "biz.btn": "اپنی ویب سائٹ بنوائیں - ای میل کریں",
       "work.kicker": "05 · ہمارا کام",
       "work.title": "ہمارا کام — <span class=\"grad-text\">یہی سائٹ</span>",
       "work.sub": "نیکسس کوئی نمونہ تصویر نہیں — یہ ایک لائیو ویب سائٹ ہے جو ہم نے ڈیزائن اور تیار کی، اور یہی اس کام کا عملی ثبوت ہے جو آپ کے بزنس کو ملے گا۔",
@@ -1042,7 +1038,7 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
       reply: "The AI Prompt Generator waits in the <a href=\"#tools\">Toolkit</a>: describe a scene in one line, pick a style (Cinematic, Photoreal, Anime, Digital Art or 3D Render) and a lighting mood, and it composes a polished English prompt you can copy straight into an image generator." ,
       more: "Why English? Image models are trained mostly on English captions, so an English prompt simply lands better — the generator writes in English even when the site is in Urdu mode. The recipe is subject + style descriptors + lighting + quality tags; change one ingredient at a time and watch the picture change." },
     { topic: "share", keys: ["share", "whatsapp", "send link", "share kaise", "share karna", "dost ko bhejna", "share on whatsapp"],
-      reply: "Use the SHARE button in the <a href=\"#home\">hero</a> — it opens WhatsApp with the NEXUS link ready to send, and the official poster appears as the preview. Or just copy this page's address and pass it on; the future travels fast." },
+      reply: "Just copy this page's address and pass it on — whenever the NEXUS link is posted, the official poster appears as the preview. The future travels fast." },
     { topic: "how-are-you", keys: ["how are you", "how r you", "kaise ho", "kya haal", "haal kaisa"],
       reply: "Running at full charge, traveller — all systems nominal and the neon is bright. How is your side of the grid?" },
     { topic: "discover", keys: ["discover", "discover section", "briefing", "briefings", "dimension", "choose your dimension"],
@@ -1121,7 +1117,7 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
     { topic: "website-days", keys: ["how many days", "how long does a website take", "website kitne din", "kitne din mein website", "website banne mein kitna time", "delivery time", "website delivery"],
       reply: "It depends on the package: Basic is ready in 5 days, Standard in 7 days, and Premium in 10 days — revisions included in each. The <a href=\"#packages\">Website Packages</a> page shows exactly what each timeline delivers." },
     { topic: "website-order", keys: ["how to order", "order a website", "order kaise", "website order karna", "i want a website", "mujhe website chahiye", "website banwana hai", "website banwani hai", "get a website", "buy a website", "apni website"],
-      reply: "Simple: open the <a href=\"#packages\">Website Packages</a> page, pick Basic, Standard or Premium, and tap the email button there — or use the big email button at the top of the <a href=\"#home\">home page</a>. Tell the keeper your business name and what you need; you get an honest plan and a fixed price before anything starts." }
+      reply: "Simple: open the <a href=\"#packages\">Website Packages</a> page, pick Basic, Standard or Premium, and tap the email button there — or tap the Get Website button in the top menu to jump straight to the packages. Tell the keeper your business name and what you need; you get an honest plan and a fixed price before anything starts." }
   ];
   var NEXA_FALLBACK = "That signal is outside my briefing, traveller — but there is plenty I can answer. Ask me about the sections (Explore, the Core, the Grid Test, the Signal form, the Toolkit), Artificial Intelligence, Digital Worlds, Future Technology, the typing test, the study timer, the ambience, or today's Signal of the Day. Or tap one of the chips below.";
   var NEXA_FALLBACK_UR = "یہ سگنل میرے دائرے سے باہر ہے، مسافر — لیکن بہت سے موضوعات پر میں جواب دے سکتا ہوں: نیکسس کے حصے (Explore، Core، کوئز، سگنل فارم، اوزار)، مصنوعی ذہانت، ڈیجیٹل دنیائیں، مستقبل کی ٹیکنالوجی، ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، پس منظر دھن (AMBIENCE) یا آج کا سگنل۔ ان میں سے کوئی ایک آزمائیں، یا نیچے دیے گئے بٹنوں میں سے چنیں۔";
@@ -1159,7 +1155,7 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
     { topic: "prompt-generator", keys: ["پرامپٹ جنریٹر", "پرامپٹ بنانا", "پرامپٹ", "تصویر کا پرامپٹ"], reply: "اے آئی پرامپٹ جنریٹر 'Toolkit' حصے میں ہے: ایک سطر میں منظر بیان کریں، انداز چنیں (سنیمائی، حقیقی تصویر جیسا، انیمے، ڈیجیٹل آرٹ یا تھری ڈی رینڈر) اور روشنی کا مزاج چنیں — یہ ایک شاندار انگریزی پرامپٹ بنا دے گا جسے کاپی کر کے سیدھا امیج جنریٹر میں لگا سکتے ہیں۔" ,
       more: "انگریزی کیوں؟ تصویری ماڈلز زیادہ تر انگریزی کیپشنز پر تربیت پاتے ہیں، اس لیے انگریزی پرامپٹ بہتر نتیجہ دیتا ہے — یہی وجہ ہے کہ سائٹ اردو موڈ میں ہو تب بھی جنریٹر انگریزی میں لکھتا ہے۔ ترکیب یہ ہے: موضوع + انداز کی تفصیل + روشنی + معیار کے ٹیگز؛ ایک وقت میں ایک جز بدلیں اور تصویر بدلتی دیکھیں۔" },
     { topic: "creator", keys: ["کس نے بنایا", "بنانے والا", "عمیر", "تخلیق کار"], reply: "نیکسس عمیر نے بنایا ہے — سادہ HTML، CSS اور JavaScript سے، بغیر کسی فریم ورک کے۔ یہ ان نیون مستقبلوں کی یاد میں ہے جن کا وعدہ کیا گیا تھا، اور اس اصل مستقبل کے لیے جو ہم خود بنا رہے ہیں۔" },
-    { topic: "share", keys: ["شیئر", "لنک بھیج", "دوست کو بھیج", "شیئر کیسے", "شیئر کرنا"], reply: "صفحے کے اوپر والے حصے میں SHARE بٹن ہے — اسے دبائیں تو WhatsApp میں نیکسس کا لنک بھیجنے کے لیے تیار ملتا ہے اور ساتھ سرکاری پوسٹر کی جھلک بھی نظر آتی ہے۔ یا بس اس صفحے کا پتہ کاپی کر کے آگے بھیج دیں۔" },
+    { topic: "share", keys: ["شیئر", "لنک بھیج", "دوست کو بھیج", "شیئر کیسے", "شیئر کرنا"], reply: "بس اس صفحے کا پتہ کاپی کر کے آگے بھیج دیں — نیکسس کا لنک جہاں بھی لگے، ساتھ سرکاری پوسٹر کی جھلک نظر آتی ہے۔" },
     { topic: "how-are-you", keys: ["کیسے ہو", "کیا حال", "خیریت"], reply: "میں بالکل ٹھیک ہوں — سارے نظام درست اور نیون روشن ہیں۔ آپ سنائیں، گرڈ کے اس پار کیا حال ہے؟" },
     { topic: "sections", keys: ["حصے", "کون سے حصے", "سیکشن", "مینیو", "کے حصے"], reply: "اس صفحے کے چھ پڑاؤ ہیں: Home — نیون شہر اور روبوٹ؛ Explore — تین بریفنگز (مصنوعی ذہانت، ڈیجیٹل دنیائیں، مستقبل کی ٹیکنالوجی)؛ Technology — نیکسس Core؛ The Grid Test — پانچ سوالوں کا کوئز؛ Signal — رکھوالے کو پیغام؛ اور Tools — چھ اوزار، ٹائپنگ ٹیسٹ سے اہم الفاظ نکالنے والے تک۔" },
     { topic: "offline", keys: ["آف لائن", "بغیر انٹرنیٹ", "نیٹ نہیں"], reply: "اس صفحے کی تقریباً ہر چیز آپ کے براؤزر میں ہی بنتی ہے — شہر، کوئز، اوزار، دھن اور میرے جواب — اس لیے صفحہ ایک بار کھل جائے تو انٹرنیٹ کے بغیر بھی چلتا رہتا ہے۔ صرف سگنل فارم کو انٹرنیٹ چاہیے، کیونکہ پیغام رکھوالے کے ان باکس تک پہنچانا ہوتا ہے۔" },
@@ -1197,7 +1193,7 @@ var ORDER_EMAIL = "ummi.unoffical@gmail.com";
     { topic: "website-price", keys: ["ویب سائٹ کی قیمت", "ویب سائٹ کتنے کی", "ویب سائٹ بنوانے کی قیمت", "ویب سائٹ کا خرچ", "پیکیج"], reply: "اس سائٹ کے خالق کاروباروں کے لیے ایسی ہی ویب سائٹس بناتے ہیں — نیکسس خود اس کام کا لائیو نمونہ ہے۔ تین طے شدہ پیکیج ہیں: بیسک $295 (پانچ صفحات کی کاروباری ویب سائٹ)، اسٹینڈرڈ $495 (ویب سائٹ کے ساتھ اے آئی چیٹ بوٹ، جو گاہکوں کو دن رات جواب دے) اور پریمیم $795 (مکمل پیکیج — آپ کی دستاویزات اور قیمت فہرست پر تربیت یافتہ چیٹ بوٹ سمیت)۔ تفصیل کے لیے <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ دیکھیں۔" ,
       more: "ہر پیکیج موبائل کے لیے موزوں اور تیز ہے، رابطہ فارم اور واٹس ایپ بٹن کے ساتھ۔ ڈیلیوری کے بعد اختیاری کیئر پلان ($99–199 ماہانہ) ہوسٹنگ کی دیکھ بھال، اپڈیٹس، چھوٹی تبدیلیاں اور ماہانہ رپورٹ دیتا ہے۔" },
     { topic: "website-days", keys: ["کتنے دن لگیں گے", "ویب سائٹ کتنے دن میں", "کتنا وقت لگے گا", "ویب سائٹ کتنے دن میں بنے گی"], reply: "پیکیج پر منحصر ہے: بیسک 5 دن میں، اسٹینڈرڈ 7 دن میں اور پریمیم 10 دن میں تیار ہوتا ہے — ہر پیکیج میں ترامیم شامل ہیں۔ کس مدت میں کیا ملتا ہے، یہ <a href=\"#packages\">ویب سائٹ پیکیجز</a> والے صفحے پر درج ہے۔" },
-    { topic: "website-order", keys: ["آرڈر کیسے دوں", "ویب سائٹ بنوانی ہے", "مجھے ویب سائٹ چاہیے", "آرڈر کیسے کریں", "ویب سائٹ کیسے بنواؤں"], reply: "طریقہ آسان ہے: <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ کھولیں، بیسک، اسٹینڈرڈ یا پریمیم چنیں اور وہاں ای میل والا بٹن دبا دیں — یا ہوم پیج کے اوپر والے بڑے ای میل بٹن سے بات کریں۔ اپنے بزنس کا نام اور ضرورت بتا دیں؛ کام شروع ہونے سے پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت مل جائے گی۔" }
+    { topic: "website-order", keys: ["آرڈر کیسے دوں", "ویب سائٹ بنوانی ہے", "مجھے ویب سائٹ چاہیے", "آرڈر کیسے کریں", "ویب سائٹ کیسے بنواؤں"], reply: "طریقہ آسان ہے: <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ کھولیں، بیسک، اسٹینڈرڈ یا پریمیم چنیں اور وہاں ای میل والا بٹن دبا دیں — یا اوپر والے مینیو میں ویب سائٹ بنوائیں بٹن سے سیدھا پیکیجز پر چلے جائیں۔ اپنے بزنس کا نام اور ضرورت بتا دیں؛ کام شروع ہونے سے پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت مل جائے گی۔" }
   ];
 
   /* --- Conversation memory -----------------------------------
