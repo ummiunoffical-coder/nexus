@@ -18,17 +18,13 @@
    ============================================================ */
 
 /* ============================================================
-   ORDERING — WhatsApp number for the "Get your website" /
-   "Order on WhatsApp" buttons (.wa-order).
-   >>> OWNER: replace the placeholder below with the real
-       WhatsApp number, international format, digits only
-       (e.g. "923001234567"). Nothing else needs changing:
-       every .wa-order button then opens
-       https://wa.me/<WHATSAPP_NUMBER> with a prefilled
-       message. While the placeholder is in place, the
-       buttons fall back to the Signal section instead. <<<
+   ORDERING — email address for the "Get your website" /
+   "Order by email" buttons (.wa-order). Owner's decision
+   (2026-12-07): orders come by email, not WhatsApp, so no
+   phone number is published. Every .wa-order button opens a
+   prefilled email to ORDER_EMAIL.
    ============================================================ */
-var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
+var ORDER_EMAIL = "ummi.unoffical@gmail.com";
 
 (function () {
   "use strict";
@@ -251,7 +247,7 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
       "nexaPromo.sub": "Ask anything. NEXA now answers with live AI, in English, Roman Urdu and اردو.",
       "nexaPromo.btn": "ASK NEXA",
       "biz.line": "Get a website like this one for your business",
-      "biz.btn": "Get your website - WhatsApp us",
+      "biz.btn": "Get your website - Email us",
       "work.kicker": "05 · OUR WORK",
       "work.title": "Our work — <span class=\"grad-text\">this very site</span>",
       "work.sub": "NEXUS is not a mockup. It is a live website we designed and built — and it is the working sample of what your business gets.",
@@ -276,7 +272,7 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
       "pkg.prem.time": "Ready in 10 days · 3 revisions",
       "pkg.prem.items": "• Everything in Standard<br>• Chatbot trained on your own documents & price list<br>• Blog / news section setup<br>• Booking or order-enquiry form<br>• 30 days free support after delivery",
       "pkg.care": "Optional care plan: $99–199/month — hosting management, updates, small changes and a monthly report.",
-      "pkg.order": "ORDER ON WHATSAPP",
+      "pkg.order": "ORDER BY EMAIL",
       "pkg.note": "Message us before ordering with your business name and what you need — you get an honest plan and a fixed price first."
     },
     ur: {
@@ -481,7 +477,7 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
       "nexaPromo.sub": "کچھ بھی پوچھیں۔ نیکسا اب لائیو AI سے جواب دیتی ہے — انگریزی، رومن اردو اور اردو میں۔",
       "nexaPromo.btn": "نیکسا سے پوچھیں",
       "biz.line": "اس سائٹ جیسی ویب سائٹ اپنے بزنس کے لیے بنوائیں",
-      "biz.btn": "اپنی ویب سائٹ بنوائیں - واٹس ایپ کریں",
+      "biz.btn": "اپنی ویب سائٹ بنوائیں - ای میل کریں",
       "work.kicker": "05 · ہمارا کام",
       "work.title": "ہمارا کام — <span class=\"grad-text\">یہی سائٹ</span>",
       "work.sub": "نیکسس کوئی نمونہ تصویر نہیں — یہ ایک لائیو ویب سائٹ ہے جو ہم نے ڈیزائن اور تیار کی، اور یہی اس کام کا عملی ثبوت ہے جو آپ کے بزنس کو ملے گا۔",
@@ -506,7 +502,7 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
       "pkg.prem.time": "10 دن میں تیار · 3 ترامیم",
       "pkg.prem.items": "• اسٹینڈرڈ کی ہر چیز<br>• آپ کی اپنی دستاویزات اور قیمت فہرست پر تربیت یافتہ چیٹ بوٹ<br>• بلاگ / خبریں سیکشن سیٹ اپ<br>• بکنگ یا آرڈر انکوائری فارم<br>• ڈیلیوری کے بعد 30 دن مفت سپورٹ",
       "pkg.care": "اختیاری کیئر پلان: $99–199 ماہانہ — ہوسٹنگ کی دیکھ بھال، اپڈیٹس، چھوٹی تبدیلیاں اور ماہانہ رپورٹ۔",
-      "pkg.order": "واٹس ایپ پر آرڈر کریں",
+      "pkg.order": "ای میل سے آرڈر کریں",
       "pkg.note": "آرڈر سے پہلے اپنے بزنس کا نام اور ضرورت بتا کر پیغام بھیجیں — پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت ملے گی۔"
     }
   };
@@ -1111,7 +1107,7 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
     { topic: "website-days", keys: ["how many days", "how long does a website take", "website kitne din", "kitne din mein website", "website banne mein kitna time", "delivery time", "website delivery"],
       reply: "It depends on the package: Basic is ready in 5 days, Standard in 7 days, and Premium in 10 days — revisions included in each. The <a href=\"#packages\">Website Packages</a> page shows exactly what each timeline delivers." },
     { topic: "website-order", keys: ["how to order", "order a website", "order kaise", "website order karna", "i want a website", "mujhe website chahiye", "website banwana hai", "website banwani hai", "get a website", "buy a website", "apni website"],
-      reply: "Simple: open the <a href=\"#packages\">Website Packages</a> page, pick Basic, Standard or Premium, and tap the WhatsApp button there — or use the big WhatsApp button at the top of the <a href=\"#home\">home page</a>. Tell the keeper your business name and what you need; you get an honest plan and a fixed price before anything starts." }
+      reply: "Simple: open the <a href=\"#packages\">Website Packages</a> page, pick Basic, Standard or Premium, and tap the email button there — or use the big email button at the top of the <a href=\"#home\">home page</a>. Tell the keeper your business name and what you need; you get an honest plan and a fixed price before anything starts." }
   ];
   var NEXA_FALLBACK = "That signal is outside my briefing, traveller — but there is plenty I can answer. Ask me about the sections (Explore, the Core, the Grid Test, the Signal form, the Toolkit), Artificial Intelligence, Digital Worlds, Future Technology, the typing test, the study timer, the ambience, or today's Signal of the Day. Or tap one of the chips below.";
   var NEXA_FALLBACK_UR = "یہ سگنل میرے دائرے سے باہر ہے، مسافر — لیکن بہت سے موضوعات پر میں جواب دے سکتا ہوں: نیکسس کے حصے (Explore، Core، کوئز، سگنل فارم، اوزار)، مصنوعی ذہانت، ڈیجیٹل دنیائیں، مستقبل کی ٹیکنالوجی، ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، پس منظر دھن (AMBIENCE) یا آج کا سگنل۔ ان میں سے کوئی ایک آزمائیں، یا نیچے دیے گئے بٹنوں میں سے چنیں۔";
@@ -1187,7 +1183,7 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
     { topic: "website-price", keys: ["ویب سائٹ کی قیمت", "ویب سائٹ کتنے کی", "ویب سائٹ بنوانے کی قیمت", "ویب سائٹ کا خرچ", "پیکیج"], reply: "اس سائٹ کے خالق کاروباروں کے لیے ایسی ہی ویب سائٹس بناتے ہیں — نیکسس خود اس کام کا لائیو نمونہ ہے۔ تین طے شدہ پیکیج ہیں: بیسک $295 (پانچ صفحات کی کاروباری ویب سائٹ)، اسٹینڈرڈ $495 (ویب سائٹ کے ساتھ اے آئی چیٹ بوٹ، جو گاہکوں کو دن رات جواب دے) اور پریمیم $795 (مکمل پیکیج — آپ کی دستاویزات اور قیمت فہرست پر تربیت یافتہ چیٹ بوٹ سمیت)۔ تفصیل کے لیے <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ دیکھیں۔" ,
       more: "ہر پیکیج موبائل کے لیے موزوں اور تیز ہے، رابطہ فارم اور واٹس ایپ بٹن کے ساتھ۔ ڈیلیوری کے بعد اختیاری کیئر پلان ($99–199 ماہانہ) ہوسٹنگ کی دیکھ بھال، اپڈیٹس، چھوٹی تبدیلیاں اور ماہانہ رپورٹ دیتا ہے۔" },
     { topic: "website-days", keys: ["کتنے دن لگیں گے", "ویب سائٹ کتنے دن میں", "کتنا وقت لگے گا", "ویب سائٹ کتنے دن میں بنے گی"], reply: "پیکیج پر منحصر ہے: بیسک 5 دن میں، اسٹینڈرڈ 7 دن میں اور پریمیم 10 دن میں تیار ہوتا ہے — ہر پیکیج میں ترامیم شامل ہیں۔ کس مدت میں کیا ملتا ہے، یہ <a href=\"#packages\">ویب سائٹ پیکیجز</a> والے صفحے پر درج ہے۔" },
-    { topic: "website-order", keys: ["آرڈر کیسے دوں", "ویب سائٹ بنوانی ہے", "مجھے ویب سائٹ چاہیے", "آرڈر کیسے کریں", "ویب سائٹ کیسے بنواؤں"], reply: "طریقہ آسان ہے: <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ کھولیں، بیسک، اسٹینڈرڈ یا پریمیم چنیں اور وہاں واٹس ایپ بٹن دبا دیں — یا ہوم پیج کے اوپر والے بڑے واٹس ایپ بٹن سے بات کریں۔ اپنے بزنس کا نام اور ضرورت بتا دیں؛ کام شروع ہونے سے پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت مل جائے گی۔" }
+    { topic: "website-order", keys: ["آرڈر کیسے دوں", "ویب سائٹ بنوانی ہے", "مجھے ویب سائٹ چاہیے", "آرڈر کیسے کریں", "ویب سائٹ کیسے بنواؤں"], reply: "طریقہ آسان ہے: <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ کھولیں، بیسک، اسٹینڈرڈ یا پریمیم چنیں اور وہاں ای میل والا بٹن دبا دیں — یا ہوم پیج کے اوپر والے بڑے ای میل بٹن سے بات کریں۔ اپنے بزنس کا نام اور ضرورت بتا دیں؛ کام شروع ہونے سے پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت مل جائے گی۔" }
   ];
 
   /* --- Conversation memory -----------------------------------
@@ -2245,19 +2241,16 @@ var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
   };
 
   /* ---------------------------------------------------------
-     15) ORDER BUTTONS — every .wa-order button points at
-     WhatsApp once the owner has filled in WHATSAPP_NUMBER
-     (top of this file). While it is still the placeholder,
-     the buttons keep their in-page fallback href (#signal),
-     so nothing ever links to a dead wa.me address.
+     15) ORDER BUTTONS — every .wa-order button opens a
+     prefilled email to ORDER_EMAIL (top of this file).
      --------------------------------------------------------- */
-  if (typeof WHATSAPP_NUMBER !== "undefined" && /^\d{7,15}$/.test(WHATSAPP_NUMBER)) {
-    var waText = encodeURIComponent("Hello! I want a website for my business. Please share the package details.");
+  if (typeof ORDER_EMAIL !== "undefined" && ORDER_EMAIL.indexOf("@") > 0) {
+    var mailHref = "mailto:" + ORDER_EMAIL
+      + "?subject=" + encodeURIComponent("Website order")
+      + "&body=" + encodeURIComponent("Hello! I want a website for my business. Please share the package details.");
     var waLinks = document.querySelectorAll(".wa-order");
     for (var wai = 0; wai < waLinks.length; wai++) {
-      waLinks[wai].setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + waText);
-      waLinks[wai].setAttribute("target", "_blank");
-      waLinks[wai].setAttribute("rel", "noopener");
+      waLinks[wai].setAttribute("href", mailHref);
     }
   }
 
