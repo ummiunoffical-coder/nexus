@@ -12,8 +12,8 @@
 <meta property="og:description" content="Step into a new dimension of digital experience. Meet NEXA, the guide bot of the grid.">
 <meta property="og:url" content="https://ummiunoffical-coder.github.io/nexus/">
 <meta property="og:image" content="https://ummiunoffical-coder.github.io/nexus/poster.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="1920">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="1350">
 <meta property="og:image:alt" content="Official NEXUS poster: the robot NEXA standing in a neon cyberpunk city">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NEXUS — The Future Is Here">
@@ -36,7 +36,7 @@
 }
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050814'/%3E%3Cpath d='M9 23V9l14 14V9' stroke='%232ee6ff' stroke-width='3.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=20261204-24">
+<link rel="stylesheet" href="style.css?v=20261207-25">
 </head>
 <body>
 
@@ -88,6 +88,14 @@
   <div class="hud hud-tr" aria-hidden="true">SECTOR 07 // GRID 51.5072° N</div>
   <div class="hud hud-bl" aria-hidden="true">AI CORE <strong>v2.6</strong></div>
   <div class="hud hud-br" aria-hidden="true">PWR ▮▮▮▮▯ 98%</div>
+
+  <!-- Business banner — this site is also the shop window:
+       a line for business visitors plus one big order button
+       that opens the Website Packages view. -->
+  <div class="biz-banner container">
+    <p class="biz-line" data-i18n="biz.line">Get a website like this one for your business</p>
+    <a class="btn btn-primary btn-big" href="#packages" data-i18n="biz.btn">Get your website - WhatsApp us</a>
+  </div>
 
   <div class="hero-inner container">
     <div class="hero-copy">
@@ -346,12 +354,35 @@
   </div>
 </section>
 
+<!-- ================= OUR WORK (portfolio) ================= -->
+<section class="section" id="work" aria-labelledby="workTitle">
+  <div class="container">
+    <p class="section-kicker reveal" data-i18n="work.kicker">05 · OUR WORK</p>
+    <h2 class="section-title reveal" id="workTitle" data-i18n="work.title">Our work — <span class="grad-text">this very site</span></h2>
+    <p class="section-sub reveal" data-i18n="work.sub">NEXUS is not a mockup. It is a live website we designed and built — and it is the working sample of what your business gets.</p>
+    <div class="work-grid reveal">
+      <img class="work-img" src="poster.jpg" width="900" height="1350" loading="lazy" alt="Official NEXUS poster: the robot NEXA standing in a neon cyberpunk city">
+      <div class="work-copy">
+        <ul class="work-feats">
+          <li data-i18n="work.f1">Live AI chatbot — NEXA answers visitors day and night</li>
+          <li data-i18n="work.f2">Two languages — English and اردو, one tap apart</li>
+          <li data-i18n="work.f3">A built-in toolkit of useful tools</li>
+          <li data-i18n="work.f4">SEO setup, so Google can find it</li>
+          <li data-i18n="work.f5">Zero monthly hosting cost</li>
+          <li data-i18n="work.f6">Loads fast, even on a slow connection</li>
+        </ul>
+        <a class="btn btn-primary" href="#packages" data-i18n="work.btn">SEE WEBSITE PACKAGES</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= TOOLS ================= -->
 <section class="section" id="tools" aria-labelledby="toolsTitle">
   <div class="container">
     <p class="section-kicker reveal" data-i18n="tools.kicker">05 · TOOLKIT</p>
     <h2 class="section-title reveal" id="toolsTitle" data-i18n="tools.title">Tools that <span class="grad-text">work</span></h2>
-    <p class="section-sub reveal" data-i18n="tools.sub">Seven instruments from the grid, free for every traveller — pick one and it opens on a page of its own: a typing test, a study timer, a text summarizer, a sentiment analyzer, a prompt generator for image AIs, a keyword extractor and an AI website check.</p>
+    <p class="section-sub reveal" data-i18n="tools.sub">Six instruments from the grid, free for every traveller — pick one and it opens on a page of its own: a typing test, a study timer, a text summarizer, a sentiment analyzer, a prompt generator for image AIs and a keyword extractor.</p>
 
     <nav class="tools-index reveal" aria-label="Toolkit index">
       <a class="tool-row" href="#tool-typing">
@@ -402,6 +433,12 @@
         </span>
         <span class="tool-open" data-i18n="tools.open">OPEN</span>
       </a>
+      <!-- ===== FEATURE FLAG: SITECHECK (AI Website Check) — TEMPORARILY HIDDEN =====
+           The tool's view + index row are commented out until the Worker's
+           POST /sitecheck route is live. TO RE-ENABLE (one step each):
+           1) remove the comment markers around this tool-row,
+           2) remove the comment markers around the #view-sitecheck section below,
+           3) uncomment the "tool-sitecheck" line in TOOL_VIEWS in script.js.
       <a class="tool-row" href="#tool-sitecheck">
         <span class="tool-num" aria-hidden="true">07</span>
         <span class="tool-row-main">
@@ -410,6 +447,7 @@
         </span>
         <span class="tool-open" data-i18n="tools.open">OPEN</span>
       </a>
+      ===== END FEATURE FLAG: SITECHECK ===== -->
     </nav>
   </div>
 </section>
@@ -568,7 +606,13 @@
   </div>
 </section>
 
-<!-- ================= TOOL VIEW: AI WEBSITE CHECK ================= -->
+<!-- ===== FEATURE FLAG: SITECHECK (AI Website Check) — TEMPORARILY HIDDEN =====
+     This whole view is commented out until the Worker's POST /sitecheck
+     route is live. TO RE-ENABLE: remove this comment wrapper (and the one
+     around the tool-row in the Toolkit index above), then uncomment the
+     "tool-sitecheck" line in TOOL_VIEWS in script.js.
+     The tool's JS in script.js is guarded by if (scInput), so with the
+     view gone it simply never initialises — nothing breaks.
 <section class="tool-view" id="view-sitecheck" hidden aria-labelledby="viewTitle-sitecheck">
   <div class="container">
     <a class="tool-back" href="#tools" data-i18n="tools.back">← All tools</a>
@@ -586,6 +630,8 @@
     </div>
   </div>
 </section>
+===== END FEATURE FLAG: SITECHECK ===== -->
+
 
 <!-- ================= NEXA VIEW: LIVE AI ================= -->
 <section class="tool-view" id="view-nexa" hidden aria-labelledby="viewTitle-nexa">
@@ -626,6 +672,41 @@
         <button class="nexa-send" type="submit" aria-label="Send message">&#10148;</button>
       </form>
     </div>
+  </div>
+</section>
+
+<!-- ================= PAGE VIEW: WEBSITE PACKAGES ================= -->
+<section class="tool-view" id="view-packages" hidden aria-labelledby="viewTitle-packages">
+  <div class="container">
+    <a class="tool-back" href="#home" data-i18n="pkg.back">← Back home</a>
+    <h2 class="tool-view-title" id="viewTitle-packages" data-i18n="pkg.title">Website <span class="grad-text">Packages</span></h2>
+    <p class="tool-sub pkg-sub" data-i18n="pkg.sub">A website like NEXUS for your business — fixed prices, no surprises. Every package is mobile-friendly and loads fast.</p>
+    <div class="pkg-grid">
+      <article class="pkg-card reveal">
+        <h3 class="pkg-name" data-i18n="pkg.basic.name">BASIC — Online Presence</h3>
+        <p class="pkg-price">$295</p>
+        <p class="pkg-time" data-i18n="pkg.basic.time">Ready in 5 days · 2 revisions</p>
+        <p class="pkg-items" data-i18n="pkg.basic.items">• 5-page business website (Home, About, Services, Gallery, Contact)<br>• Mobile-responsive, fast loading<br>• Contact form + WhatsApp button<br>• Google Maps location embed<br>• Basic on-page SEO (titles, meta descriptions)</p>
+      </article>
+      <article class="pkg-card pkg-popular reveal">
+        <p class="pkg-badge" data-i18n="pkg.popular">MOST POPULAR</p>
+        <h3 class="pkg-name" data-i18n="pkg.std.name">STANDARD — Website + Chatbot</h3>
+        <p class="pkg-price">$495</p>
+        <p class="pkg-time" data-i18n="pkg.std.time">Ready in 7 days · 3 revisions</p>
+        <p class="pkg-items" data-i18n="pkg.std.items">• Everything in Basic<br>• AI chatbot that answers customer FAQs 24/7 (timings, prices, services, location)<br>• Google Business Profile setup<br>• Google Search Console + sitemap submission<br>• Speed optimisation</p>
+      </article>
+      <article class="pkg-card reveal">
+        <h3 class="pkg-name" data-i18n="pkg.prem.name">PREMIUM — Complete Package</h3>
+        <p class="pkg-price">$795</p>
+        <p class="pkg-time" data-i18n="pkg.prem.time">Ready in 10 days · 3 revisions</p>
+        <p class="pkg-items" data-i18n="pkg.prem.items">• Everything in Standard<br>• Chatbot trained on your own documents &amp; price list<br>• Blog / news section setup<br>• Booking or order-enquiry form<br>• 30 days free support after delivery</p>
+      </article>
+    </div>
+    <p class="pkg-care" data-i18n="pkg.care">Optional care plan: $99–199/month — hosting management, updates, small changes and a monthly report.</p>
+    <p class="pkg-order-row">
+      <a class="btn btn-primary btn-big wa-order" href="#signal" data-i18n="pkg.order">ORDER ON WHATSAPP</a>
+    </p>
+    <p class="pkg-note" data-i18n="pkg.note">Message us before ordering with your business name and what you need — you get an honest plan and a fixed price first.</p>
   </div>
 </section>
 
@@ -677,6 +758,6 @@
   </button>
 </div>
 
-<script src="script.js?v=20261204-24"></script>
+<script src="script.js?v=20261207-25"></script>
 </body>
 </html>

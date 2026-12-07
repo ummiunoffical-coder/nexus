@@ -16,6 +16,20 @@
    Everything is dependency-free. If canvas is missing, the
    CSS gradient sky + SVG robot still carry the hero.
    ============================================================ */
+
+/* ============================================================
+   ORDERING — WhatsApp number for the "Get your website" /
+   "Order on WhatsApp" buttons (.wa-order).
+   >>> OWNER: replace the placeholder below with the real
+       WhatsApp number, international format, digits only
+       (e.g. "923001234567"). Nothing else needs changing:
+       every .wa-order button then opens
+       https://wa.me/<WHATSAPP_NUMBER> with a prefilled
+       message. While the placeholder is in place, the
+       buttons fall back to the Signal section instead. <<<
+   ============================================================ */
+var WHATSAPP_NUMBER = "REPLACE_WITH_NUMBER";
+
 (function () {
   "use strict";
 
@@ -27,8 +41,9 @@
      element, flips <html lang/dir>, then notifies hooks so
      JS-driven text (quiz, timers, signal form) re-renders in
      the new language too. Content pieces stay English in
-     both modes: the quiz questions, the Signal of the Day
-     lines and the typing samples. NEXA answers in whatever
+     both modes: the quiz questions and the typing samples.
+     The Signal of the Day pool mixes English and اردو lines
+     and shows the same line in both modes. NEXA answers in whatever
      language it is asked in, independent of this toggle.
      The choice lives in memory only — nothing is stored.
      --------------------------------------------------------- */
@@ -104,9 +119,9 @@
       "updates.emailPh": "you@future.net",
       "updates.btn": "SUBSCRIBE",
       "updates.note": "One email when something new lands on the grid. Powered by Buttondown.",
-      "tools.kicker": "05 · TOOLKIT",
+      "tools.kicker": "06 · TOOLKIT",
       "tools.title": "Tools that <span class=\"grad-text\">work</span>",
-      "tools.sub": "Seven instruments from the grid, free for every traveller — pick one to open it on its own page: a typing test, a study timer, a text summariser, a sentiment analyser, a prompt generator for image AIs, a keyword extractor and an AI website check.",
+      "tools.sub": "Six instruments from the grid, free for every traveller — pick one to open it on its own page: a typing test, a study timer, a text summariser, a sentiment analyser, a prompt generator for image AIs and a keyword extractor.",
       "tools.open": "OPEN",
       "tools.back": "← All tools",
       "typing.title": "Typing Test",
@@ -234,7 +249,35 @@
       "nexaView.back": "← Back",
       "nexaPromo.title": "Meet NEXA — a real AI",
       "nexaPromo.sub": "Ask anything. NEXA now answers with live AI, in English, Roman Urdu and اردو.",
-      "nexaPromo.btn": "ASK NEXA"
+      "nexaPromo.btn": "ASK NEXA",
+      "biz.line": "Get a website like this one for your business",
+      "biz.btn": "Get your website - WhatsApp us",
+      "work.kicker": "05 · OUR WORK",
+      "work.title": "Our work — <span class=\"grad-text\">this very site</span>",
+      "work.sub": "NEXUS is not a mockup. It is a live website we designed and built — and it is the working sample of what your business gets.",
+      "work.f1": "Live AI chatbot — NEXA answers visitors day and night",
+      "work.f2": "Two languages — English and اردو, one tap apart",
+      "work.f3": "A built-in toolkit of useful tools",
+      "work.f4": "SEO setup, so Google can find it",
+      "work.f5": "Zero monthly hosting cost",
+      "work.f6": "Loads fast, even on a slow connection",
+      "work.btn": "SEE WEBSITE PACKAGES",
+      "pkg.back": "← Back home",
+      "pkg.title": "Website <span class=\"grad-text\">Packages</span>",
+      "pkg.sub": "A website like NEXUS for your business — fixed prices, no surprises. Every package is mobile-friendly and loads fast.",
+      "pkg.popular": "MOST POPULAR",
+      "pkg.basic.name": "BASIC — Online Presence",
+      "pkg.basic.time": "Ready in 5 days · 2 revisions",
+      "pkg.basic.items": "• 5-page business website (Home, About, Services, Gallery, Contact)<br>• Mobile-responsive, fast loading<br>• Contact form + WhatsApp button<br>• Google Maps location embed<br>• Basic on-page SEO (titles, meta descriptions)",
+      "pkg.std.name": "STANDARD — Website + Chatbot",
+      "pkg.std.time": "Ready in 7 days · 3 revisions",
+      "pkg.std.items": "• Everything in Basic<br>• AI chatbot that answers customer FAQs 24/7 (timings, prices, services, location)<br>• Google Business Profile setup<br>• Google Search Console + sitemap submission<br>• Speed optimisation",
+      "pkg.prem.name": "PREMIUM — Complete Package",
+      "pkg.prem.time": "Ready in 10 days · 3 revisions",
+      "pkg.prem.items": "• Everything in Standard<br>• Chatbot trained on your own documents & price list<br>• Blog / news section setup<br>• Booking or order-enquiry form<br>• 30 days free support after delivery",
+      "pkg.care": "Optional care plan: $99–199/month — hosting management, updates, small changes and a monthly report.",
+      "pkg.order": "ORDER ON WHATSAPP",
+      "pkg.note": "Message us before ordering with your business name and what you need — you get an honest plan and a fixed price first."
     },
     ur: {
       "skip": "مواد پر جائیں",
@@ -306,9 +349,9 @@
       "updates.emailPh": "you@future.net",
       "updates.btn": "سبسکرائب کریں",
       "updates.note": "جب بھی گرڈ پر کچھ نیا آئے گا، ایک ای میل ملے گی۔ Buttondown کے ذریعے۔",
-      "tools.kicker": "05 · ٹول کٹ",
+      "tools.kicker": "06 · ٹول کٹ",
       "tools.title": "اوزار جو <span class=\"grad-text\">کام</span> کرتے ہیں",
-      "tools.sub": "گرڈ کے سات اوزار، ہر مسافر کے لیے مفت — کوئی ایک چنیں اور وہ اپنے الگ صفحے پر کھل جائے گا: ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، متن کا خلاصہ بنانے والا، جذبات کا تجزیہ کرنے والا، تصویری اے آئی کے لیے پرامپٹ بنانے والا، اہم الفاظ نکالنے والا اور اے آئی ویب سائٹ جانچ۔",
+      "tools.sub": "گرڈ کے چھ اوزار، ہر مسافر کے لیے مفت — کوئی ایک چنیں اور وہ اپنے الگ صفحے پر کھل جائے گا: ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، متن کا خلاصہ بنانے والا، جذبات کا تجزیہ کرنے والا، تصویری اے آئی کے لیے پرامپٹ بنانے والا اور اہم الفاظ نکالنے والا۔",
       "tools.open": "کھولیں",
       "tools.back": "→ تمام اوزار",
       "typing.title": "ٹائپنگ ٹیسٹ",
@@ -436,7 +479,35 @@
       "nexaView.back": "واپس ←",
       "nexaPromo.title": "نیکسا سے ملیں — ایک اصلی AI",
       "nexaPromo.sub": "کچھ بھی پوچھیں۔ نیکسا اب لائیو AI سے جواب دیتی ہے — انگریزی، رومن اردو اور اردو میں۔",
-      "nexaPromo.btn": "نیکسا سے پوچھیں"
+      "nexaPromo.btn": "نیکسا سے پوچھیں",
+      "biz.line": "اس سائٹ جیسی ویب سائٹ اپنے بزنس کے لیے بنوائیں",
+      "biz.btn": "اپنی ویب سائٹ بنوائیں - واٹس ایپ کریں",
+      "work.kicker": "05 · ہمارا کام",
+      "work.title": "ہمارا کام — <span class=\"grad-text\">یہی سائٹ</span>",
+      "work.sub": "نیکسس کوئی نمونہ تصویر نہیں — یہ ایک لائیو ویب سائٹ ہے جو ہم نے ڈیزائن اور تیار کی، اور یہی اس کام کا عملی ثبوت ہے جو آپ کے بزنس کو ملے گا۔",
+      "work.f1": "لائیو اے آئی چیٹ بوٹ — نیکسا دن رات آنے والوں کو جواب دیتی ہے",
+      "work.f2": "دو زبانیں — انگریزی اور اردو، ایک ٹیپ کی دوری پر",
+      "work.f3": "مفید اوزاروں کا اندرونی ٹول کٹ",
+      "work.f4": "SEO سیٹ اپ، تاکہ گوگل اسے ڈھونڈ سکے",
+      "work.f5": "ماہانہ ہوسٹنگ خرچ صفر",
+      "work.f6": "تیز لوڈ — سست انٹرنیٹ پر بھی",
+      "work.btn": "ویب سائٹ پیکیجز دیکھیں",
+      "pkg.back": "→ ہوم پر واپس",
+      "pkg.title": "ویب سائٹ <span class=\"grad-text\">پیکیجز</span>",
+      "pkg.sub": "آپ کے بزنس کے لیے نیکسس جیسی ویب سائٹ — طے شدہ قیمتیں، کوئی چھپا خرچ نہیں۔ ہر پیکیج موبائل کے لیے موزوں اور تیز لوڈ ہوتا ہے۔",
+      "pkg.popular": "سب سے مقبول",
+      "pkg.basic.name": "بیسک — آن لائن موجودگی",
+      "pkg.basic.time": "5 دن میں تیار · 2 ترامیم",
+      "pkg.basic.items": "• 5 صفحات کی کاروباری ویب سائٹ (ہوم، ہمارے بارے میں، خدمات، گیلری، رابطہ)<br>• موبائل کے لیے موزوں، تیز لوڈ<br>• رابطہ فارم + واٹس ایپ بٹن<br>• گوگل میپس پر مقام<br>• بنیادی آن پیج SEO (عنوانات، تفصیلات)",
+      "pkg.std.name": "اسٹینڈرڈ — ویب سائٹ + چیٹ بوٹ",
+      "pkg.std.time": "7 دن میں تیار · 3 ترامیم",
+      "pkg.std.items": "• بیسک کی ہر چیز<br>• اے آئی چیٹ بوٹ جو گاہکوں کے عام سوالات کا جواب دن رات دے (اوقات، قیمتیں، خدمات، مقام)<br>• گوگل بزنس پروفائل سیٹ اپ<br>• گوگل سرچ کنسول + سائٹ میپ جمع کرانا<br>• اسپیڈ بہتر بنانا",
+      "pkg.prem.name": "پریمیم — مکمل پیکیج",
+      "pkg.prem.time": "10 دن میں تیار · 3 ترامیم",
+      "pkg.prem.items": "• اسٹینڈرڈ کی ہر چیز<br>• آپ کی اپنی دستاویزات اور قیمت فہرست پر تربیت یافتہ چیٹ بوٹ<br>• بلاگ / خبریں سیکشن سیٹ اپ<br>• بکنگ یا آرڈر انکوائری فارم<br>• ڈیلیوری کے بعد 30 دن مفت سپورٹ",
+      "pkg.care": "اختیاری کیئر پلان: $99–199 ماہانہ — ہوسٹنگ کی دیکھ بھال، اپڈیٹس، چھوٹی تبدیلیاں اور ماہانہ رپورٹ۔",
+      "pkg.order": "واٹس ایپ پر آرڈر کریں",
+      "pkg.note": "آرڈر سے پہلے اپنے بزنس کا نام اور ضرورت بتا کر پیغام بھیجیں — پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت ملے گی۔"
     }
   };
   var curLang = "en";
@@ -1033,7 +1104,14 @@
       more: "Open does not automatically mean safe or good — it means inspectable. Anyone CAN look, which is not the same as someone having looked. The strongest open projects earn trust the slow way: public code, public arguments, and a long record of fixing what the crowd finds." },
     { topic: "ai-history", keys: ["history of ai", "ai kab shuru", "ai ki tareekh", "when did ai start", "turing"],
       reply: "The short history: in 1950 Alan Turing asked whether machines can think and proposed his famous test. The field got its name in 1956 at a Dartmouth workshop, rode waves of hype and winters of disappointment, then changed forever when data, cheap computing and neural networks met in the 2010s. The language models of the 2020s are the latest chapter, not the first page." ,
-      more: "The winters are the instructive part: twice, in the 1970s and again around 1990, grand promises outran the hardware and funding froze. What ended the last winter was not a slogan but arithmetic — more data and faster chips made old ideas suddenly work. A lesson the grid repeats: timing is a technology too." }
+      more: "The winters are the instructive part: twice, in the 1970s and again around 1990, grand promises outran the hardware and funding froze. What ended the last winter was not a slogan but arithmetic — more data and faster chips made old ideas suddenly work. A lesson the grid repeats: timing is a technology too." },
+    { topic: "website-price", keys: ["website price", "website cost", "how much does a website cost", "website ki qeemat", "website banane ki qeemat", "website ke charges", "business website price", "web design price", "website package", "website packages", "qeemat kya hai"],
+      reply: "The keeper builds websites like this one for businesses — NEXUS itself is the live sample. Three fixed packages: <strong>Basic $295</strong> — a 5-page business website; <strong>Standard $495</strong> — the website plus an AI chatbot that answers customers 24/7; and <strong>Premium $795</strong> — everything, with the chatbot trained on your own documents and price list. Full details: <a href=\"#packages\">Website Packages</a>." ,
+      more: "Every package is mobile-friendly and fast, with a contact form and a WhatsApp button. After delivery, an optional care plan ($99–199/month) covers hosting management, updates, small changes and a monthly report." },
+    { topic: "website-days", keys: ["how many days", "how long does a website take", "website kitne din", "kitne din mein website", "website banne mein kitna time", "delivery time", "website delivery"],
+      reply: "It depends on the package: Basic is ready in 5 days, Standard in 7 days, and Premium in 10 days — revisions included in each. The <a href=\"#packages\">Website Packages</a> page shows exactly what each timeline delivers." },
+    { topic: "website-order", keys: ["how to order", "order a website", "order kaise", "website order karna", "i want a website", "mujhe website chahiye", "website banwana hai", "website banwani hai", "get a website", "buy a website", "apni website"],
+      reply: "Simple: open the <a href=\"#packages\">Website Packages</a> page, pick Basic, Standard or Premium, and tap the WhatsApp button there — or use the big WhatsApp button at the top of the <a href=\"#home\">home page</a>. Tell the keeper your business name and what you need; you get an honest plan and a fixed price before anything starts." }
   ];
   var NEXA_FALLBACK = "That signal is outside my briefing, traveller — but there is plenty I can answer. Ask me about the sections (Explore, the Core, the Grid Test, the Signal form, the Toolkit), Artificial Intelligence, Digital Worlds, Future Technology, the typing test, the study timer, the ambience, or today's Signal of the Day. Or tap one of the chips below.";
   var NEXA_FALLBACK_UR = "یہ سگنل میرے دائرے سے باہر ہے، مسافر — لیکن بہت سے موضوعات پر میں جواب دے سکتا ہوں: نیکسس کے حصے (Explore، Core، کوئز، سگنل فارم، اوزار)، مصنوعی ذہانت، ڈیجیٹل دنیائیں، مستقبل کی ٹیکنالوجی، ٹائپنگ ٹیسٹ، اسٹڈی ٹائمر، پس منظر دھن (AMBIENCE) یا آج کا سگنل۔ ان میں سے کوئی ایک آزمائیں، یا نیچے دیے گئے بٹنوں میں سے چنیں۔";
@@ -1105,7 +1183,11 @@
     { topic: "open-source", keys: ["اوپن سورس", "مفت سورس کوڈ", "اوپن سورس کیا"], reply: "اوپن سورس کا مطلب ہے نسخہ سب کے سامنے: کسی پروگرام کا سورس کوڈ کوئی بھی پڑھ، پرکھ اور بہتر کر سکتا ہے، ایسے لائسنس کے تحت جو اسے بانٹنے کے قابل رکھے۔ Linux، Firefox اور انٹرنیٹ کے بڑے حصے کی بنیادیں اسی طرح بنیں — کھلے عام، ہزاروں آنکھوں کی جانچ کے ساتھ۔" ,
       more: "کھلا ہونا خود بخود محفوظ یا اچھا ہونا نہیں ہوتا — اس کا مطلب ہے پرکھا جا سکنے والا۔ کوئی بھی دیکھ سکتا ہے، مگر یہ الگ بات ہے کہ کسی نے دیکھا بھی ہو۔ مضبوط اوپن پروجیکٹ اعتماد آہستہ کماتے ہیں: کھلا کوڈ، کھلی بحث، اور بھیڑ کی پائی ہوئی غلطیاں درست کرنے کا لمبا ریکارڈ۔" },
     { topic: "deep-vs-ml", keys: ["ڈیپ لرننگ", "مشین لرننگ اور ڈیپ لرننگ", "ڈیپ لرننگ کیا"], reply: "مشین لرننگ وسیع فن ہے: ایسے نظام جو ہاتھ سے لکھے اصولوں کے بجائے ڈیٹا سے نمونے سیکھتے ہیں۔ ڈیپ لرننگ اس کے اندر ایک طاقتور خاندان ہے — بڑے، کئی پرتوں والے نیورل نیٹ ورکس سے سیکھنا۔ تو ہر ڈیپ لرننگ نظام مشین لرننگ ہے، مگر ہر مشین لرننگ نظام ڈیپ نہیں۔ 'ڈیپ' صرف پرتوں کی گنتی ہے۔" ,
-      more: "فرق کب اہم ہوتا ہے؟ ڈیپ نیٹ ورک خام، بے ترتیب مواد پر چمکتے ہیں — تصاویر، آواز، زبان — جہاں اصول ہاتھ سے گنوانا ممکن نہیں۔ چھوٹی، صاف عددی جدولوں پر سادہ مشین لرننگ اکثر جیتتی ہے، اور وہ سستی اور سمجھانے میں آسان بھی ہوتی ہے۔ دونوں میں سے چننا انجینئرنگ ہے، فیشن نہیں۔" }
+      more: "فرق کب اہم ہوتا ہے؟ ڈیپ نیٹ ورک خام، بے ترتیب مواد پر چمکتے ہیں — تصاویر، آواز، زبان — جہاں اصول ہاتھ سے گنوانا ممکن نہیں۔ چھوٹی، صاف عددی جدولوں پر سادہ مشین لرننگ اکثر جیتتی ہے، اور وہ سستی اور سمجھانے میں آسان بھی ہوتی ہے۔ دونوں میں سے چننا انجینئرنگ ہے، فیشن نہیں۔" },
+    { topic: "website-price", keys: ["ویب سائٹ کی قیمت", "ویب سائٹ کتنے کی", "ویب سائٹ بنوانے کی قیمت", "ویب سائٹ کا خرچ", "پیکیج"], reply: "اس سائٹ کے خالق کاروباروں کے لیے ایسی ہی ویب سائٹس بناتے ہیں — نیکسس خود اس کام کا لائیو نمونہ ہے۔ تین طے شدہ پیکیج ہیں: بیسک $295 (پانچ صفحات کی کاروباری ویب سائٹ)، اسٹینڈرڈ $495 (ویب سائٹ کے ساتھ اے آئی چیٹ بوٹ، جو گاہکوں کو دن رات جواب دے) اور پریمیم $795 (مکمل پیکیج — آپ کی دستاویزات اور قیمت فہرست پر تربیت یافتہ چیٹ بوٹ سمیت)۔ تفصیل کے لیے <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ دیکھیں۔" ,
+      more: "ہر پیکیج موبائل کے لیے موزوں اور تیز ہے، رابطہ فارم اور واٹس ایپ بٹن کے ساتھ۔ ڈیلیوری کے بعد اختیاری کیئر پلان ($99–199 ماہانہ) ہوسٹنگ کی دیکھ بھال، اپڈیٹس، چھوٹی تبدیلیاں اور ماہانہ رپورٹ دیتا ہے۔" },
+    { topic: "website-days", keys: ["کتنے دن لگیں گے", "ویب سائٹ کتنے دن میں", "کتنا وقت لگے گا", "ویب سائٹ کتنے دن میں بنے گی"], reply: "پیکیج پر منحصر ہے: بیسک 5 دن میں، اسٹینڈرڈ 7 دن میں اور پریمیم 10 دن میں تیار ہوتا ہے — ہر پیکیج میں ترامیم شامل ہیں۔ کس مدت میں کیا ملتا ہے، یہ <a href=\"#packages\">ویب سائٹ پیکیجز</a> والے صفحے پر درج ہے۔" },
+    { topic: "website-order", keys: ["آرڈر کیسے دوں", "ویب سائٹ بنوانی ہے", "مجھے ویب سائٹ چاہیے", "آرڈر کیسے کریں", "ویب سائٹ کیسے بنواؤں"], reply: "طریقہ آسان ہے: <a href=\"#packages\">ویب سائٹ پیکیجز</a> والا صفحہ کھولیں، بیسک، اسٹینڈرڈ یا پریمیم چنیں اور وہاں واٹس ایپ بٹن دبا دیں — یا ہوم پیج کے اوپر والے بڑے واٹس ایپ بٹن سے بات کریں۔ اپنے بزنس کا نام اور ضرورت بتا دیں؛ کام شروع ہونے سے پہلے ایماندارانہ منصوبہ اور طے شدہ قیمت مل جائے گی۔" }
   ];
 
   /* --- Conversation memory -----------------------------------
@@ -2064,7 +2146,21 @@
       "In the neon dark, the ones who build carry their own light.",
       "A prototype today is a portal tomorrow.",
       "Static is only a signal that has not found its frequency yet.",
-      "The grid rewards those who transmit, not those who wait."
+      "The grid rewards those who transmit, not those who wait.",
+      "A machine can copy a masterpiece; only you can mean one.",
+      "Every expert on the grid was once a beginner who refused to log off.",
+      "The best interface is the one you never have to think about.",
+      "Data is the new rain — build something that catches it.",
+      "Curiosity is the oldest technology. Keep it updated.",
+      "The future arrives quietly, disguised as an ordinary Tuesday.",
+      "Build the tool you wish existed; the grid will find a use for it.",
+      "Questions are the source code of every discovery.",
+      "مستقبل ان کا ہوتا ہے جو آج پہلا قدم اٹھاتے ہیں۔",
+      "ہر بڑی ایجاد کبھی ایک چھوٹا سا سوال تھی۔",
+      "مشینیں حساب لگاتی ہیں، انسان معنی بناتے ہیں۔",
+      "جو روز تھوڑا سیکھتا ہے، وہ کل سب سے آگے ہوتا ہے۔",
+      "خواب وہی سچ ہوتے ہیں جن پر کام کیا جائے۔",
+      "ٹیکنالوجی بدلتی رہتی ہے، سیکھنے والا ہمیشہ آگے رہتا ہے۔"
     ];
     var sotdNow = new Date();
     var sotdStart = new Date(sotdNow.getFullYear(), 0, 0);
@@ -2085,9 +2181,14 @@
      their view containers are shown and hidden, so a study
      timer left running or a typing test left half-typed
      survives the trip to a view and back untouched.
-     The same mechanics carry one page view of their own:
+     The same mechanics carry page views of their own:
      #nexa opens NEXA's full-page chat (view-nexa), whose
-     back link returns to the home view (empty hash).
+     back link returns to the home view (empty hash), and
+     #packages opens the Website Packages page (view-packages).
+     FEATURE FLAG: SITECHECK — the #tool-sitecheck route is
+     commented out in TOOL_VIEWS below while the AI Website
+     Check is hidden in index.html (Worker /sitecheck not yet
+     live); re-enable all three spots together.
      --------------------------------------------------------- */
   var TOOL_VIEWS = {
     "tool-typing": "view-typing",
@@ -2095,11 +2196,15 @@
     "tool-summarizer": "view-summarizer",
     "tool-sentiment": "view-sentiment",
     "tool-prompt": "view-prompt",
-    "tool-keywords": "view-keywords",
-    "tool-sitecheck": "view-sitecheck"
+    "tool-keywords": "view-keywords"
+    /* FEATURE FLAG: SITECHECK — route disabled while the tool is
+       hidden (see index.html). Re-enable together with the HTML:
+       restore the next line —
+    "tool-sitecheck": "view-sitecheck" */
   };
   var PAGE_VIEWS = {
-    "nexa": "view-nexa"
+    "nexa": "view-nexa",
+    "packages": "view-packages"
   };
   var ROUTE_VIEWS = {};
   for (var rvm in TOOL_VIEWS) ROUTE_VIEWS[rvm] = TOOL_VIEWS[rvm];
@@ -2138,6 +2243,23 @@
     apply: applyRoute,
     current: function () { return currentToolRoute; }
   };
+
+  /* ---------------------------------------------------------
+     15) ORDER BUTTONS — every .wa-order button points at
+     WhatsApp once the owner has filled in WHATSAPP_NUMBER
+     (top of this file). While it is still the placeholder,
+     the buttons keep their in-page fallback href (#signal),
+     so nothing ever links to a dead wa.me address.
+     --------------------------------------------------------- */
+  if (typeof WHATSAPP_NUMBER !== "undefined" && /^\d{7,15}$/.test(WHATSAPP_NUMBER)) {
+    var waText = encodeURIComponent("Hello! I want a website for my business. Please share the package details.");
+    var waLinks = document.querySelectorAll(".wa-order");
+    for (var wai = 0; wai < waLinks.length; wai++) {
+      waLinks[wai].setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + waText);
+      waLinks[wai].setAttribute("target", "_blank");
+      waLinks[wai].setAttribute("rel", "noopener");
+    }
+  }
 
 })();
 
