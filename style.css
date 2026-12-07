@@ -580,13 +580,16 @@ html[dir="rtl"] .tool-output ul{padding-left:0;padding-right:1.25rem}
 .tools-index{margin-top:2.2rem;display:grid;gap:1.2rem;grid-template-columns:1fr}
 @media (min-width:640px){.tools-index{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1024px){.tools-index{grid-template-columns:repeat(3,1fr)}}
-.tool-row{display:flex;flex-direction:column;gap:.85rem;padding:1.35rem 1.3rem 1.25rem;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(8px);transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .25s ease}
+.tool-row{display:flex;flex-direction:column;gap:.6rem;padding:1.05rem 1.15rem;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(8px);transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .25s ease}
 .tool-row:hover,.tool-row:focus-visible{background:rgba(46,230,255,.07);border-color:rgba(46,230,255,.55);transform:translateY(-3px);box-shadow:0 14px 34px rgba(2,8,24,.55),0 0 22px rgba(46,230,255,.13)}
 .tool-num{font-weight:900;font-size:.95rem;color:var(--cyan);letter-spacing:.08em;min-width:2.2rem}
-.tool-row-main{flex:1;min-width:0}
+.tool-top{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}
+.tool-icon{color:var(--cyan);opacity:.9;line-height:0;flex:none}
+.tool-icon svg{display:block;width:24px;height:24px}
+.tool-row-main{min-width:0}
 .tool-row-name{display:block;font-weight:800;font-size:1.08rem}
-.tool-row-desc{display:block;color:var(--muted);font-size:.9rem;margin-top:.3rem}
-.tool-open{flex:none;align-self:flex-start;margin-top:.35rem;display:inline-flex;align-items:center;gap:.45rem;font-size:.75rem;font-weight:800;letter-spacing:.2em;color:var(--cyan);padding:.42rem .85rem;border:1px solid var(--line);border-radius:999px;background:rgba(46,230,255,.07)}
+.tool-row-desc{display:block;color:var(--muted);font-size:.9rem;margin-top:.2rem}
+.tool-open{flex:none;align-self:flex-start;margin-top:.15rem;display:inline-flex;align-items:center;gap:.45rem;font-size:.85rem;font-weight:800;letter-spacing:.18em;color:#fff;padding:.6rem 1.25rem;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:linear-gradient(92deg,#3d9bff,#2273d6);box-shadow:0 0 14px rgba(59,155,255,.35)}
 .tool-open::after{content:"→";font-size:1rem;transition:transform .2s ease}
 .tool-row:hover .tool-open::after{transform:translateX(3px)}
 main.view-open > :not(.tool-view){display:none}
