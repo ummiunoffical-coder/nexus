@@ -561,7 +561,7 @@ html[dir="rtl"] .tool-output ul{padding-left:0;padding-right:1.25rem}
 }
 
 /* ---------- Toolkit index + tool views ----------
-   The Toolkit section is now an index of names: each row
+   The Toolkit section is an index of cards: each card
    links to a hash route (#tool-typing, ...) and the router
    in script.js opens that tool as its own page-like view —
    a .tool-view section that lives in <main> after #tools.
@@ -569,22 +569,23 @@ html[dir="rtl"] .tool-output ul{padding-left:0;padding-right:1.25rem}
    other direct child is hidden; header, footer and NEXA
    stay on screen. Views are shown/hidden only — the tool
    cards inside are never moved or rebuilt. */
-.tools-index{margin-top:2.2rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);backdrop-filter:blur(8px);overflow:hidden}
-.tool-row{display:flex;align-items:center;gap:1.1rem;padding:1.05rem 1.3rem;text-decoration:none;color:var(--ink);transition:background .2s ease}
-.tool-row + .tool-row{border-top:1px solid var(--line)}
-.tool-row:hover,.tool-row:focus-visible{background:rgba(46,230,255,.07)}
+.tools-index{margin-top:2.2rem;display:grid;gap:1.2rem;grid-template-columns:1fr}
+@media (min-width:640px){.tools-index{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.tools-index{grid-template-columns:repeat(3,1fr)}}
+.tool-row{display:flex;flex-direction:column;gap:.85rem;padding:1.35rem 1.3rem 1.25rem;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(8px);transition:background .2s ease,border-color .2s ease,transform .2s ease,box-shadow .25s ease}
+.tool-row:hover,.tool-row:focus-visible{background:rgba(46,230,255,.07);border-color:rgba(46,230,255,.55);transform:translateY(-3px);box-shadow:0 14px 34px rgba(2,8,24,.55),0 0 22px rgba(46,230,255,.13)}
 .tool-num{font-weight:900;font-size:.95rem;color:var(--cyan);letter-spacing:.08em;min-width:2.2rem}
 .tool-row-main{flex:1;min-width:0}
-.tool-row-name{display:block;font-weight:800;font-size:1.05rem}
-.tool-row-desc{display:block;color:var(--muted);font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tool-open{flex:none;display:inline-flex;align-items:center;gap:.45rem;font-size:.75rem;font-weight:800;letter-spacing:.2em;color:var(--cyan)}
+.tool-row-name{display:block;font-weight:800;font-size:1.08rem}
+.tool-row-desc{display:block;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.tool-open{flex:none;align-self:flex-start;margin-top:.35rem;display:inline-flex;align-items:center;gap:.45rem;font-size:.75rem;font-weight:800;letter-spacing:.2em;color:var(--cyan);padding:.42rem .85rem;border:1px solid var(--line);border-radius:999px;background:rgba(46,230,255,.07)}
 .tool-open::after{content:"→";font-size:1rem;transition:transform .2s ease}
 .tool-row:hover .tool-open::after{transform:translateX(3px)}
 main.view-open > :not(.tool-view){display:none}
 .tool-view{display:none;padding:7rem 0 6rem;background:var(--bg-2);min-height:70vh;max-width:100%;overflow-x:hidden;overflow-x:clip}
 .tool-view.open{display:block;animation:toolViewIn .35s ease both}
 @keyframes toolViewIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.tool-view.open{animation:none}.tool-open::after{transition:none}}
+@media (prefers-reduced-motion:reduce){.tool-view.open{animation:none}.tool-open::after{transition:none}.tool-row{transition:none}}
 .tool-back{display:inline-block;color:var(--cyan);text-decoration:none;font-weight:700;letter-spacing:.06em;margin-bottom:1.3rem}
 .tool-back:hover{text-decoration:underline}
 .tool-view-title{font-size:clamp(1.9rem,4.6vw,2.9rem);font-weight:900;line-height:1.12;margin-bottom:1.6rem}
